@@ -1,0 +1,25 @@
+plugins {
+    id 'org.jetbrains.kotlin.jvm'
+}
+
+group = 'com.eliasmeyer.spai'
+version = '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    testImplementation 'org.jetbrains.kotlin:kotlin-test'
+    testImplementation("org.junit.jupiter:junit-jupiter-params")
+    testImplementation("org.instancio:instancio-core:5.6.0")
+    testImplementation("org.instancio:instancio-junit:5.6.0")
+}
+
+kotlin {
+    jvmToolchain(23)
+}
+
+test {
+    useJUnitPlatform()
+}
