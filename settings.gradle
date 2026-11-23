@@ -3,3 +3,4 @@ plugins {
 }
 rootProject.name = 'simplified-payment-ai'
 include 'simplified-payment-ai-core'
+include 'simplified-payment-ai-app'
