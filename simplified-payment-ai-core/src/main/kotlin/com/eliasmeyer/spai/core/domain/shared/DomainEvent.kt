@@ -1,7 +1,7 @@
 package com.eliasmeyer.spai.core.domain.shared
 
+import java.time.Instant
 import java.util.*
-import kotlin.time.Instant
 
 interface DomainEvent {
 

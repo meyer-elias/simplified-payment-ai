@@ -1,5 +1,6 @@
 package com.eliasmeyer.spai.core.domain.shared
 
+import com.eliasmeyer.spai.core.domain.shared.identifier.Identifiable
 import java.util.function.Supplier
 
 abstract class AggregateRoot<I>(

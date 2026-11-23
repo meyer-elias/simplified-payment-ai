@@ -1,15 +1,15 @@
-package com.eliasmeyer.spai.core.domain.shared
+package com.eliasmeyer.spai.core.domain.shared.identifier
 
 import java.io.Serializable
 
 interface Identifiable<T> : Serializable,
     Comparable<Identifiable<T>> where T : Serializable, T : Comparable<T> {
 
-    fun indentifier(): T
+    fun identifier(): T
 
-    fun asString(): String = indentifier().toString()
+    fun asString(): String = identifier().toString()
 
     override fun compareTo(other: Identifiable<T>): Int =
-        indentifier().compareTo(other.indentifier())
+        identifier().compareTo(other.identifier())
 
 }

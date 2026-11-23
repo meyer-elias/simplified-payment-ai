@@ -1,4 +1,4 @@
-package com.eliasmeyer.spai.core.domain.shared
+package com.eliasmeyer.spai.core.domain.shared.identifier
 
 import java.util.*
 

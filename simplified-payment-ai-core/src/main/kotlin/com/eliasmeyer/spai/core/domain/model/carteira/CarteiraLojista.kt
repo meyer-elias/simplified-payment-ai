@@ -1,7 +1,7 @@
 package com.eliasmeyer.spai.core.domain.model.carteira
 
 import com.eliasmeyer.spai.core.domain.model.usuario.UsuarioId
-import java.time.OffsetDateTime
+import java.time.Instant
 
 class CarteiraLojista : Carteira {
     internal constructor(
@@ -13,12 +13,13 @@ class CarteiraLojista : Carteira {
         TipoConta.LOJISTA
     )
 
+    /** Reconstitui uma carteira já existente (ex.: carregada do banco). */
     internal constructor(
         carteiraId: CarteiraId,
         usuarioId: UsuarioId,
         saldoDisponivel: Dinheiro,
         dinheiroReservado: Dinheiro,
-        dataUltimaAtualizacao: OffsetDateTime
+        dataUltimaAtualizacao: Instant
     ) : super(
         carteiraId, usuarioId, saldoDisponivel, dinheiroReservado,
         TipoConta.LOJISTA, dataUltimaAtualizacao

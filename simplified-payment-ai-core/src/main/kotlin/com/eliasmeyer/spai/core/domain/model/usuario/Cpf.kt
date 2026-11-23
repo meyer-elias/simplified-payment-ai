@@ -4,7 +4,14 @@ class Cpf(numero: String) : Documento(numero) {
 
     companion object {
 
+        private val ONZE_DIGITOS = "\\d{11}".toRegex()
+
         private fun isValid(digits: String): Boolean {
+            // Exige exatamente 11 dígitos numéricos (evita StringIndexOutOfBounds abaixo)
+            if (!digits.matches(ONZE_DIGITOS)) {
+                return false
+            }
+
             // Rejeita CPF com todos os dígitos iguais
             if (digits.matches("(\\d)\\1{10}".toRegex())) {
                 return false
